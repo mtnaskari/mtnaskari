@@ -47,16 +47,16 @@ Software engineer from Isfahan, working on backends, systems and the occasional 
   - [chore(release): pin conventional-changelog and its angular preset #1471](https://github.com/uptrace/bun/pull/1471)
 - [**agenda/agenda**](https://github.com/agenda/agenda) <samp>★ 9.7k</samp> &nbsp; [fix(postgres-backend): update only the row found by unique() #1816](https://github.com/agenda/agenda/pull/1816)
 - [**redis/go-redis**](https://github.com/redis/go-redis) <samp>★ 22k</samp> &nbsp; [refactor(command): track key-spec fields in a bitmask #4278](https://github.com/redis/go-redis/pull/4278)
-- [**testcontainers/testcontainers-go**](https://github.com/testcontainers/testcontainers-go) <samp>★ 5k</samp> &nbsp; [feat(dynamodb): add WithInMemory option #4094](https://github.com/testcontainers/testcontainers-go/pull/4094)
+- [**testcontainers/testcontainers-go**](https://github.com/testcontainers/testcontainers-go) <samp>★ 5.1k</samp> &nbsp; [feat(dynamodb): add WithInMemory option #4094](https://github.com/testcontainers/testcontainers-go/pull/4094)
 <!-- OSS:END -->
 
 #### <samp>Latest writing</samp>
 
 <!-- WRITING:START -->
+- <samp>2026-12-05</samp> &nbsp; [Cost to Build an App Like Uber, Instagram or Airbnb](https://www.askari.pro/en/blog/cost-to-build-an-app-like-uber)
 - <samp>2026-11-30</samp> &nbsp; [How to Encrypt .env Files: dotenvx, SOPS and goraz Compared](https://www.askari.pro/en/blog/how-to-encrypt-env-files)
 - <samp>2026-11-27</samp> &nbsp; [Claude Code vs Cursor vs Codex: Price and When to Use Each (2026)](https://www.askari.pro/en/blog/claude-code-vs-cursor-vs-codex)
 - <samp>2026-11-24</samp> &nbsp; [How to Build a Telegram (and Bale) Bot With Node.js: Step by Step](https://www.askari.pro/en/blog/how-to-build-a-telegram-bot)
-- <samp>2026-11-21</samp> &nbsp; [Is It Still Worth Becoming a Software Developer? Honest Advice for Juniors in the AI Era](https://www.askari.pro/en/blog/future-of-junior-developers)
 <!-- WRITING:END -->
 
 #### <samp>Stack</samp>
