@@ -53,10 +53,10 @@ Software engineer from Isfahan, working on backends, systems and the occasional 
 #### <samp>Latest writing</samp>
 
 <!-- WRITING:START -->
+- <samp>2026-12-11</samp> &nbsp; [Website Design Contract: What It Must Include, Clause by Clause](https://www.askari.pro/en/blog/website-design-contract)
 - <samp>2026-12-08</samp> &nbsp; [Telegram Bot Python Tutorial: Build It Step by Step, Then Run It on Bale](https://www.askari.pro/en/blog/telegram-bot-python)
 - <samp>2026-12-05</samp> &nbsp; [Cost to Build an App Like Uber, Instagram or Airbnb](https://www.askari.pro/en/blog/cost-to-build-an-app-like-uber)
 - <samp>2026-11-30</samp> &nbsp; [How to Encrypt .env Files: dotenvx, SOPS and goraz Compared](https://www.askari.pro/en/blog/how-to-encrypt-env-files)
-- <samp>2026-11-27</samp> &nbsp; [Claude Code vs Cursor vs Codex: Price and When to Use Each (2026)](https://www.askari.pro/en/blog/claude-code-vs-cursor-vs-codex)
 <!-- WRITING:END -->
 
 #### <samp>Stack</samp>
