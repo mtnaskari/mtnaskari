@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="128" viewBox="0 0 432 128" role="img" aria-label="gozar">
+  <rect width="432" height="128" rx="18" fill="#f3f1ee"/>
+  <rect x="0.5" y="0.5" width="431" height="127" rx="17.5" fill="none" stroke="#dedad4"/>
+  <svg x="22" y="24" width="76" height="76" viewBox="0 0 256 256"><path fill="#121212" d="M44 228V118Q44 70 128 22Q212 70 212 118V228H174V122Q174 92 128 62Q82 92 82 122V228Z"/><path fill="#0e7c66" d="M100 228H156L138 132Q128 120 118 132Z"/></svg>
+  <text x="112" y="44" fill="#121212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.4">gozar</text>
+  <text x="112" y="70" fill="#6b6864" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Self-hosted gateway to Telegram,</text><text x="112" y="89" fill="#6b6864" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">GitHub and other APIs.</text>
+  <circle cx="385.4" cy="39" r="5" fill="#00ADD8"/>
+  <text x="410" y="44" text-anchor="end" fill="#6b6864" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">Go</text>
+</svg>
