@@ -54,10 +54,10 @@ Software engineer from Isfahan, working on backends, systems and the occasional 
 #### <samp>Latest writing</samp>
 
 <!-- WRITING:START -->
+- <samp>2026-12-25</samp> &nbsp; [How Long Does It Take to Learn Programming? A Realistic Roadmap to Your First Job](https://www.askari.pro/en/blog/how-long-to-learn-programming)
 - <samp>2026-12-22</samp> &nbsp; [WordPress vs Custom Website: Cost, Speed, Security and When Each Fits](https://www.askari.pro/en/blog/wordpress-vs-custom-website)
 - <samp>2026-12-18</samp> &nbsp; [AI Telegram Bot: Building a Telegram Chatbot With AI That Survives Real Users](https://www.askari.pro/en/blog/ai-telegram-bot)
 - <samp>2026-12-15</samp> &nbsp; [What Is an AI Agent? How It Works, Real Examples, Costs and Risks](https://www.askari.pro/en/blog/what-is-an-ai-agent)
-- <samp>2026-12-11</samp> &nbsp; [Website Design Contract: What It Must Include, Clause by Clause](https://www.askari.pro/en/blog/website-design-contract)
 <!-- WRITING:END -->
 
 #### <samp>Stack</samp>
